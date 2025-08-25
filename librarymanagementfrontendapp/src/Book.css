@@ -1,0 +1,74 @@
+.book-container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2rem;
+  border-radius: 2rem;
+  box-shadow: 0 0 10px blueviolet;
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.book-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.book-controls-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.book-controls-author {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.book-controls-top input {
+  flex: 1 1 850px;
+  min-width: 850px;
+}
+
+.book-controls-author input {
+  flex: 1 1 950px;
+  min-width: 950px;
+}
+
+.book-controls input {
+  max-width: 300px;
+  width: 100%;
+  padding: 0.5rem;
+}
+
+.book-controls button {
+  padding: 0.5rem 1rem;
+}
+
+.table th,
+.table td {
+  vertical-align: middle;
+  text-align: center;
+}
+
+.btn-warning {
+  background-color: #f0ad4e;
+  border-color: #f0ad4e;
+  color: white;
+}
+
+.btn-danger {
+  background-color: #d9534f;
+  border-color: #d9534f;
+  color: white;
+}
+
+.table th {
+  background-color: lavender;
+  color: black;
+  text-align: center;
+}

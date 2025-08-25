@@ -1,0 +1,27 @@
+.navbar {
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  color: white ;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-link {
+  font-size: 1.1rem;
+  margin-left: 1rem;
+  color: white ;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.nav-link.active {
+  background-color: blue;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  font-weight: bold;
+  color: #fff !important;
+}

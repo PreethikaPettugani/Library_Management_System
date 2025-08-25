@@ -1,0 +1,42 @@
+.author-container {
+ background: rgba(255, 255, 255, 0.9);
+  padding: 2rem;
+  border-radius: 2rem;
+  box-shadow: 0 0 10px blueviolet;
+  margin: 2rem auto ;
+  width: 90%; 
+  max-width: 1200px;   
+}
+
+.author-toolbar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.author-search {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.author-search-btn {
+  margin-right: auto;
+}
+
+.author-add-btn {
+  margin-left: 10px;
+}
+.author-edit-btn {
+  background-color: orange;
+  color: white;
+}
+.author-delete-btn {
+  background-color: red;
+  color: white;
+  margin-left: 5px;
+}
+.table th {
+  background-color:lavender;
+  color: black;
+  text-align: center;
+}

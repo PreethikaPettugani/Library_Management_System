@@ -1,0 +1,250 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\data\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\data\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\services\\interface\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\services\\interface\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\dtos\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\dtos\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\services\\interface\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\services\\interface\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|c:\\users\\pettugani.preethika\\onedrive - solera holdings, inc\\project\\librarymanagementsystem\\librarymanagementsystem\\migrations\\20250702165515_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B097D79A-E95B-4E50-9E2E-8CB0C16C5A5F}|LibraryManagementSystem\\LibraryManagementSystem.csproj|solutionrelative:librarymanagementsystem\\migrations\\20250702165515_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Services\\AuthorService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Services\\AuthorService.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Services\\AuthorService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Services\\AuthorService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAMwDwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:48:37.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Program.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:35:48.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Services\\Interface\\IAuthorService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Services\\Interface\\IAuthorService.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Services\\Interface\\IAuthorService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Services\\Interface\\IAuthorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T03:01:31.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Controllers\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Controllers\\AuthorController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:31:36.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\appsettings.json",
+              "RelativeToolTip": "LibraryManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-14T06:15:44.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LibraryDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Data\\LibraryDBContext.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Data\\LibraryDBContext.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Data\\LibraryDBContext.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Data\\LibraryDBContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:41:02.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "LibraryManagementSystem\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwBoAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-14T04:05:22.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\DTOs\\BookDto.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\DTOs\\BookDto.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\DTOs\\BookDto.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\DTOs\\BookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:32:52.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Models\\Author.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:43:36.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthorDto.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\DTOs\\AuthorDto.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\DTOs\\AuthorDto.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\DTOs\\AuthorDto.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\DTOs\\AuthorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T02:59:50.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Services\\Interface\\IBookService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Services\\Interface\\IBookService.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Services\\Interface\\IBookService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Services\\Interface\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T04:21:06.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Controllers\\BookController.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T15:38:44.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Services\\BookService.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Services\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:48:53.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250702165515_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Migrations\\20250702165515_InitialCreate.cs",
+              "RelativeDocumentMoniker": "LibraryManagementSystem\\Migrations\\20250702165515_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Pettugani.Preethika\\OneDrive - Solera Holdings, Inc\\Project\\LibraryManagementSystem\\LibraryManagementSystem\\Migrations\\20250702165515_InitialCreate.cs",
+              "RelativeToolTip": "LibraryManagementSystem\\Migrations\\20250702165515_InitialCreate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T16:55:16.045Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
